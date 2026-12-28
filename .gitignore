@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+*.key
+*.pem
+*.db
+*.sqlite*
+vault/
+notes/
+logs/
